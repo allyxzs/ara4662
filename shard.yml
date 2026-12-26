@@ -1,0 +1,10 @@
+name: ara4662
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Creative Recycling & Upcycling Chronicler — creative recycling & upcycling chronicler with timeline, milestones, notes and retrospective (ARA 4662, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4662:
+    main: src/main.cr
