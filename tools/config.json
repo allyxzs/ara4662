@@ -1,0 +1,33 @@
+{
+ "n": 4662,
+ "name": "Creative Recycling & Upcycling Chronicler",
+ "function": "creative recycling & upcycling chronicler with timeline, milestones, notes and retrospective",
+ "palette": "#8ecae6",
+ "layout": "dial",
+ "port": 46620,
+ "defaults": [
+  28.0,
+  7.0,
+  3.0,
+  8.0
+ ],
+ "result": [
+  21.0,
+  2.62,
+  28.0,
+  25.0
+ ],
+ "inputs": [
+  "Memories to record (upcycling projects)",
+  "Already recorded",
+  "Recorded per week",
+  "Weeks of the retrospective"
+ ],
+ "outputs": [
+  "Still to record",
+  "Needed per week",
+  "Projected recorded",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M42 34 a26 26 0 0 1 34 6 M84 62 a26 26 0 0 1 -30 22 M34 72 a26 26 0 0 1 4 -34\" fill=\"none\" stroke=\"#8ecae6\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M78 24 l-2 18 -16 -6 M96 76 l-18 2 4 -16 M24 50 l16 -8 6 16\" fill=\"none\" stroke=\"#8ecae6\" stroke-width=\"5\" stroke-linejoin=\"round\"/></svg>"
+}
